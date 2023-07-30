@@ -40,6 +40,9 @@
 ### Deletar
 ![](https://github.com/iamfurukawa/fiap-flutter-final/blob/main/docs-images/sl-delete.gif)
 
+### Marcar item como comprado
+![](https://github.com/iamfurukawa/fiap-flutter-final/blob/main/docs-images/sl-mark.gif)
+
 ### Logout
 ![](https://github.com/iamfurukawa/fiap-flutter-final/blob/main/docs-images/sl-logout.gif)
 
